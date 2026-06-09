@@ -2,8 +2,7 @@
 
 채권-원자재-비트코인 간 관계의 구조적 변화 분석 (1995–2025)
 
-웹 버전: https://gkfla2020-bit.github.io/research/vol-integrated-kr/
-
+웹 버전: https://jeenuchoi.github.io/vol-integrated-research/
 ---
 
 ## 주요 결과
